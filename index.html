@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games Creation: mobile games for Android</title>
+<meta name="description" content="Games Creation is a mobile game studio making driving, simulation, action and casual games for Android phones and tablets.">
+<meta name="theme-color" content="#0b6b4a">
+<meta property="og:title" content="Games Creation">
+<meta property="og:description" content="Mobile games, built from the ground up.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="apple-touch-icon" href="assets/logo-512.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="44" height="44">Games Creation</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="site-nav" aria-label="Main">
+      <a href="#games">Games</a>
+      <a href="#make">What we make</a>
+      <a href="#process">How we work</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="nav-contact" href="#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-copy">
+      <h1>Mobile games, built from the ground up</h1>
+      <p>Games Creation is a mobile game studio for Android phones and tablets. Try the ground for yourself: drag across the road and the truck will drive whatever you draw.</p>
+    </div>
+    <div class="road">
+      <canvas id="road" role="img" aria-label="A truck driving along a road that you can reshape by dragging, or with the buttons below."></canvas>
+      <div class="wrap road-controls" id="roadControls" hidden>
+        <button type="button" id="hill">Add a hill</button>
+        <button type="button" id="flat">Flatten road</button>
+        <button type="button" id="drive">Stop truck</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="games">
+    <div class="wrap">
+      <h2>Our games</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter games by type" hidden></div>
+      <div class="game-grid" id="gamesGrid">
+        <div class="no-games">
+          <p class="no-games-title">Our releases will be listed here</p>
+          <p>Each game gets its own card with a link to its official Google Play page. To ask about a game, <a href="#contact">write to us</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section make" id="make">
+    <div class="wrap">
+      <h2>What we make</h2>
+      <div class="gantry">
+        <div class="lane">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="25"/><circle cx="32" cy="32" r="7"/><path d="M7 29h18M39 29h18M32 39v18"/></svg>
+          <h3>Driving</h3><p>Cars, trucks and roads that are fun to steer with your thumbs.</p>
+        </div>
+        <div class="lane">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5c4 0 5 5 5 10v9l21 13v6l-21-6v11l7 6v5l-12-3-12 3v-5l7-6V37L6 43v-6l21-13v-9c0-5 1-10 5-10z"/></svg>
+          <h3>Simulation</h3><p>Take the controls of a machine and learn how to handle it.</p>
+        </div>
+        <div class="lane">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M37 5L13 37h16l-4 22 26-34H34z"/></svg>
+          <h3>Action</h3><p>Quick missions that ask for good timing and fast decisions.</p>
+        </div>
+        <div class="lane">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 20h15c-5-12 17-12 12 0h17v14c-12-5-12 17 0 12v12H8z"/></svg>
+          <h3>Casual</h3><p>Simple rules and short rounds for a spare five minutes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <h2>How a game gets made</h2>
+      <ol class="route">
+        <li><h3>Find the idea</h3><p>We explore concepts, mechanics and places until one is fun to talk about.</p></li>
+        <li><h3>Make it playable</h3><p>A rough version goes on a phone, so we can judge the controls by hand.</p></li>
+        <li><h3>Tune it</h3><p>We work on performance, visuals and the small details players notice.</p></li>
+        <li><h3>Release and listen</h3><p>The game goes to the store, and player feedback shapes the updates.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <div>
+        <h2>Write to us</h2>
+        <p>Send a bug, an idea or a business question. For a bug, include the game name, your phone model and your Android version so we can find it faster.</p>
+      </div>
+      <div class="contact-details">
+        <a class="email" data-email href="mailto:gamescreation137@gmail.com">gamescreation137@gmail.com</a>
+        <button type="button" id="copyEmail" hidden>Copy email address</button>
+        <span data-phone hidden><a href="#"></a></span>
+        <div class="socials" id="socials"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="40" height="40">Games Creation</a>
+    <nav aria-label="Footer"><a href="#games">Games</a><a href="#contact">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></nav>
+    <p>© 2026 Games Creation. All rights reserved. Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+<script src="content.js"></script>
+<script src="app.js"></script>
+<script src="road.js"></script>
+</body>
+</html>
